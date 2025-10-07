@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>John Doe Skin</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+        }
+        /* Header */
+        
+        .header {
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .header img {
+            width: 400px;
+            height: auto;
+        }
+        /* Bố cục chính */
+        
+        .container {
+            display: flex;
+            justify-content: center;
+            margin: 20px;
+        }
+        /* Sidebar bên trái */
+        
+        .sidebar {
+            width: 150px;
+            background-color: #fff;
+            margin-right: 20px;
+            border: 2px solid #000;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .sidebar button {
+            padding: 10px;
+            border: none;
+            border-bottom: 1px solid black;
+            cursor: pointer;
+            background-color: white;
+            font-weight: bold;
+        }
+        
+        .sidebar button:hover {
+            background-color: #ffe6e6;
+        }
+        
+        .sidebar button.active {
+            background-color: #ffffff;
+            color: rgb(0, 0, 0);
+        }
+        /* Vùng nội dung chính */
+        
+        .content {
+            flex: 1;
+            border: 2px solid black;
+            padding: 10px;
+        }
+        
+        .content h2 {
+            font-style: italic;
+            margin-top: 0;
+        }
+        
+        .content img {
+            float: right;
+            width: 300px;
+            height: auto;
+            margin-left: 15px;
+        }
+        /* Footer */
+        
+        .footer {
+            text-align: center;
+            padding: 10px;
+            border-top: 1px solid #000;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<img src="john doe.webp" alt="John Doe" style="display: block; margin: 0 auto;">
+
+<body>
+    <!-- Phần đầu trang -->
+    <div class="header">
+
+    </div>
+
+    <!-- Bố cục chính -->
+    <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <button class="active" onclick="showSkin('macdinh', this)">Mặc định</button>
+            <button onclick="showSkin('gasharpoon', this)">Gas Harpoon</button>
+            <button onclick="showSkin('annihilation', this)">Annihilation</button>
+        </div>
+
+        <!-- Nội dung chính -->
+        <div id="content" class="content">
+            <h2><i>cảnh báo</i></h2>
+            <img src="mèo được xoa đầu.gif" alt="John Doe">
+            <p><b>trang web là một sảng phẩm CHỈ PHỤC VỤ CHO VIỆC HỌC, đừng có lấy web tao làm wiki nha mấy thằng ngu</b></p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        được thực hiện bởi Bùi Phi Toàn lớp CQT24107 với sự hỗ trợ GPT 5.0
+    </div>
+
+    <!-- JavaScript: giúp nút hoạt động -->
+    <script>
+        function showSkin(type, button) {
+            const content = document.getElementById("content");
+
+            // Xóa vùng chọn hiện tại
+            const buttons = document.querySelectorAll(".sidebar button");
+            buttons.forEach(btn => btn.classList.remove("active"));
+
+            // Gắn vùng chọn mới
+            button.classList.add("active");
+
+            // Tạo nội dung mới
+            let html = "";
+
+            if (type === "macdinh") {
+                html = `
+                    <img src="macdinh.webp" alt="John Doe">
+                    <img src="john doe.webp" alt="John Doe" style="float: left; margin-right: 10px;">
+                    <p style="text-align: right;"><b>mặc định xuất hiện với hình dạng một người Roblox da sáng, thân mình màu vàng, tượng trưng cho áo sơ mi, và chân màu xanh, tượng trưng cho quần. Dấu hiệu rõ ràng nhất cho thấy anh ta bị biến dạng bởi mã Roblox đã lỗi thời là cánh tay phải bị biến dạng, phủ đầy mã đen và tạo thành hình gai nhọn. Mã nhị phân màu đỏ rỉ ra từ tay chân, và mắt phải của anh ta chuyển sang màu đỏ hoàn toàn, xung quanh cũng là mã đen tương tự</b></p>
+                `;
+            } else if (type === "gasharpoon") {
+                html = `
+                    <img src="gasharpoon.webp" alt="Gas Harpoon">
+                    <img src="Gasharpoon_td.webp" alt="Gasharpoon" style="float: left; margin-right: 10px;">
+                    <p style="text-align: right;"><b>Gasharpoon là một skin biến John Doe thành Effloresced GasHarpoon, ám chỉ Ahab của Limbus Company. Skin này biến Dấu Chân Kỹ Thuật Số của John Doe và màu nhị phân của Năng Lượng Hư Hại thành màng mỏng nhợt nhạt, đỏ và xanh lam, đồng thời biến các gai Năng Lượng Hư Hại thành màu trắng nhợt, cũng được bao phủ bởi những màng mỏng đó. John Doe giờ đây khoác lên mình bộ trang phục cướp biển điển hình, cùng với những màng mỏng nhợt nhạt hơn nữa tạo nên bàn tay vuốt và cây lao móc khổng lồ EGO.</b></p>
+                `;
+            } else if (type === "annihilation") {
+                html = `
+                    <img src="Annihilation.webp" alt="Annihilation">
+                    <img src="Annihilation_td.webp" alt="Annihilation" style="float: left; margin-right: 10px;">
+                    <p style="text-align: right;"><b>Annihilation chỉ bao gồm ba màu. Đầu, thân và chân của hắn màu đen với họa tiết lưới màu hồng bao quanh, cùng với đường viền màu hồng đậm. Hai cánh tay hắn màu hồng đỏ, được chia thành hai khối lập phương và một quả cầu nhỏ ở mỗi bên. Tay trái của hắn có bốn ngón tay hình tam giác lơ lửng, màu hồng ngoại trừ mặt trong có một hình tam giác nhỏ hơn màu trắng. Mặt khác, tay phải của hắn không có "bàn tay", thay vào đó là một chiếc gai lớn ban đầu có màu hồng và mờ dần thành màu đen ở đầu. Chiếc gai này kéo dài từ "cổ tay" của hắn với nhiều chiếc gai nhỏ hơn lơ lửng xung quanh. Phần hư hỏng trên bàn chân hắn trở nên hình khối và có màu hồng, giống như dạng sóng âm thanh. Mắt phải của hắn màu đen với đồng tử và đường viền màu trắng, xung quanh có các hạt hư hỏng hình vuông màu hồng; mắt trái của hắn màu trắng ở giữa với đường viền màu hồng dày, cùng với những giọt nước mắt chảy ra từ đó. Annihilation đội một chiếc vương miện màu hồng phía trên góc trái đầu, một chiếc áo choàng có màu chuyển dần từ hồng sang đen ở sau lưng và một chiếc vòng cổ có hình tam giác màu hồng với tâm màu trắng quanh cổ.</b></p>
+                    <p style="text-align: right; font-size: 50px;"><b>skin như lồn btw</b></p>
+
+                `;
+            }
+
+            // Thay nội dung mới vào khung
+            content.innerHTML = html;
+        }
+    </script>
+</body>
+
+</html>
